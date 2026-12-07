@@ -9,6 +9,11 @@ numpy>=2.0,<2.5            # pyam 4.0 requires numpy<2.5
 openpyxl>=3.1              # read .xlsx submission files
 xlsxwriter>=3.0            # write .xlsx outputs via pyam
 
+# --- Simple climate model data (scmdata) and netCDF ---
+scmdata>=0.19,<0.20        # reads/writes submissions in scmdata's format (CSV and netCDF); used by src/make_netcdf_template.py
+netCDF4>=1.7               # netCDF backend scmdata uses to write and read .nc files
+xarray<2026.9              # scmdata 0.19's grouping functions (e.g. convert_unit, process_over) fail with xarray 2026.9 or later
+
 # --- Plotting ---
 matplotlib>=3.8,<3.11      # pyam 4.0 requires matplotlib<3.11
 seaborn>=0.13
